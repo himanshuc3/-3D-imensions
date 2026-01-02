@@ -1,12 +1,10 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-    pligin: [],
+    plugin: [],
     resolve: {
         alias: {
-
-        },
-        
+        },    
     },
     build:{
         // Source-maps shouldn't technically be made public
